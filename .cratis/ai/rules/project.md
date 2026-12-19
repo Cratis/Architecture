@@ -1,3 +1,5 @@
+First, read the shared rules at `.cratis/ai/rules/general.md` from the repository root.
+
 # Architecture — project context
 
 Roslyn analyzers that turn Cratis architectural conventions into build-time
