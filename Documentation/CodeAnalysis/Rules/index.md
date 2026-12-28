@@ -34,3 +34,5 @@ Find the diagnostic ID reported by your editor or build in the table below. Open
 | [CRARCH0024](crarch0024-loggermessage-container-conventions.md) | LoggerMessage container conventions | Warning | LoggerMessage methods must live in convention-based containers for consistency |
 | [CRARCH0025](crarch0025-use-cratis-fundamentals-traces.md) | Use Cratis Fundamentals traces | Warning | Tracing should flow through Cratis Fundamentals abstractions for consistency |
 | [CRARCH0026](crarch0026-use-cratis-fundamentals-metrics.md) | Use Cratis Fundamentals metrics | Warning | Metrics should use Cratis Fundamentals abstractions instead of raw instrument creation |
+| [CRARCH0027](crarch0027-exceptions-must-not-drive-program-flow.md) | Exceptions must not drive program flow | Warning | A throw that a catch in the same method handles |
+| [CRARCH0028](crarch0028-do-not-catch-an-exception-a-check-would-answer.md) | Do not catch an exception a check would answer | Warning | Catching FormatException, KeyNotFoundException, NullReferenceException and similar instead of checking first |

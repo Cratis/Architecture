@@ -16,6 +16,8 @@ public partial class ArchitectureAnalyzer
 {
     static void AnalyzeThrow(SyntaxNodeAnalysisContext context)
     {
+        NoThrowCaughtInSameMethodRule.Analyze(context);
+
         var expression = context.Node switch
         {
             ThrowStatementSyntax statement => statement.Expression,

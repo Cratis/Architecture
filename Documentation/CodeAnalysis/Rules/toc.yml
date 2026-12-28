@@ -53,3 +53,7 @@
       href: crarch0025-use-cratis-fundamentals-traces.md
     - name: CRARCH0026 Use Cratis Fundamentals metrics
       href: crarch0026-use-cratis-fundamentals-metrics.md
+    - name: CRARCH0027 Exceptions must not drive program flow
+      href: crarch0027-exceptions-must-not-drive-program-flow.md
+    - name: CRARCH0028 Do not catch an exception a check would answer
+      href: crarch0028-do-not-catch-an-exception-a-check-would-answer.md

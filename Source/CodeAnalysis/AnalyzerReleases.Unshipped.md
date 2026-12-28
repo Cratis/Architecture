@@ -31,3 +31,5 @@ CRARCH0023 | Architecture | Warning | Use typed logger category
 CRARCH0024 | Architecture | Warning | LoggerMessage container conventions
 CRARCH0025 | Architecture | Warning | Use Cratis Fundamentals traces
 CRARCH0026 | Architecture | Warning | Use Cratis Fundamentals metrics
+CRARCH0027 | Architecture | Warning | Exceptions must not drive program flow (a throw caught in the same method)
+CRARCH0028 | Architecture | Warning | Do not catch an exception a check would answer
