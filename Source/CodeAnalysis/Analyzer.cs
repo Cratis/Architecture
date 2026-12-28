@@ -44,6 +44,8 @@ public partial class ArchitectureAnalyzer : DiagnosticAnalyzer
         LoggerMessageContainerConventionsRule.Descriptor,
         UseCratisFundamentalsTracesRule.Descriptor,
         UseCratisFundamentalsMetricsRule.Descriptor,
+        NoThrowCaughtInSameMethodRule.Descriptor,
+        NoCatchOfCheckableExceptionRule.Descriptor,
     ];
 
     /// <inheritdoc/>
@@ -55,6 +57,7 @@ public partial class ArchitectureAnalyzer : DiagnosticAnalyzer
         context.RegisterSymbolAction(AnalyzeNamedType, SymbolKind.NamedType);
         context.RegisterSyntaxNodeAction(AnalyzeNamespace, SyntaxKind.NamespaceDeclaration, SyntaxKind.FileScopedNamespaceDeclaration);
         context.RegisterSyntaxTreeAction(AnalyzeSyntaxTree);
+        context.RegisterSyntaxNodeAction(NoCatchOfCheckableExceptionRule.Analyze, SyntaxKind.CatchClause);
         context.RegisterSyntaxNodeAction(AnalyzeThrow, SyntaxKind.ThrowStatement, SyntaxKind.ThrowExpression);
         context.RegisterSyntaxNodeAction(AnalyzeInvocation, SyntaxKind.InvocationExpression);
         context.RegisterSyntaxNodeAction(AnalyzeBinaryExpression, SyntaxKind.EqualsExpression, SyntaxKind.NotEqualsExpression, SyntaxKind.AddExpression);

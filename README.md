@@ -54,10 +54,10 @@ That means agent-generated code gets validated against your architectural standa
 
 ## What the analyzers enforce
 
-26 rules (CRARCH0001–CRARCH0026) covering:
+28 rules (CRARCH0001–CRARCH0028) covering:
 
 - **Domain-oriented naming** — exception type naming, no technical postfixes on class names, static class naming conventions, domain-oriented namespaces aligned with folder paths
-- **Exceptions** — domain-specific exception types instead of built-in framework exceptions
+- **Exceptions** — domain-specific exception types instead of built-in framework exceptions, and no exceptions that choose a path (a throw caught in the same method, catching what a check or a `Try` method answers)
 - **Logging and observability** — source-generated `LoggerMessage` logging, typed logger categories, and Cratis Fundamentals traces and metrics
 - **Async hygiene** — no `async void`, no blocking on async calls, unawaited calls handled, no `Async` method-name postfix
 - **Dependency injection** — no `IServiceProvider` injection, no concrete type injection, constructor fan-out limits
